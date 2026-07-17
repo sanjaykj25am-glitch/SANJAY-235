@@ -1,7 +1,7 @@
 # SANJAY-235
 <div align="center">
 
-# 💀 Hey, I'm YOUR_NAME
+# 💀 Hey, I'm SANJAY
 
 ### 🔴 "Maximum Effort."
 
